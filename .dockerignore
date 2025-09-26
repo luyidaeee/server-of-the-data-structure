@@ -1,0 +1,13 @@
+# 忽略不必要的文件和目录，加快构建
+.git
+.gitignore
+.idea
+*.iml
+.DS_Store
+node_modules
+# 构建输出
+/target
+# 日志与临时
+*.log
+.tmp/
+
