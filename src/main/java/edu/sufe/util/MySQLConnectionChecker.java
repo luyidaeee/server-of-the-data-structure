@@ -1,4 +1,4 @@
-package com.example.util;
+package edu.sufe.util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -6,11 +6,13 @@ import java.sql.SQLException;
 
 /**
  * 工具类：检测 MySQL 连接是否成功
+ *
  */
 public class MySQLConnectionChecker {
 
     /**
      * 检测 MySQL 连接是否成功
+     *
      * @param url      JDBC URL，例如 "jdbc:mysql://localhost:3306/test?useSSL=false&serverTimezone=UTC"
      * @param username 数据库用户名
      * @param password 数据库密码
